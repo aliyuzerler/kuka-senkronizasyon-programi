@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "kind": "illustrative_cell_layout",
+  "units": "m",
+  "floorWidthM": 4.0,
+  "floorDepthM": 4.0,
+  "robots": [
+    { "id": "R01", "baseTranslationM": [1.4, 0.0, 0.0], "baseYawRadians": 3.141592653589793 },
+    { "id": "R02", "baseTranslationM": [0.7, 1.2124355653, 0.0], "baseYawRadians": 4.1887902047863905 },
+    { "id": "R03", "baseTranslationM": [-0.7, 1.2124355653, 0.0], "baseYawRadians": 5.235987755982989 },
+    { "id": "R04", "baseTranslationM": [-1.4, 0.0, 0.0], "baseYawRadians": 6.283185307179586 },
+    { "id": "R05", "baseTranslationM": [-0.7, -1.2124355653, 0.0], "baseYawRadians": 7.330382858376184 },
+    { "id": "R06", "baseTranslationM": [0.7, -1.2124355653, 0.0], "baseYawRadians": 8.377580409572781 }
+  ]
+}

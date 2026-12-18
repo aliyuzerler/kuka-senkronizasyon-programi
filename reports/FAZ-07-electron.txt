@@ -1,0 +1,5 @@
+PASS 6-robot telemetry record, stale quality, null physical fields, saved replay, offline persistence, playback
+PASS Phase 07 reference model FK, singularity, IK and 90-degree reference pose in Electron; extra IPC field rejected
+PASS ZIP archive and offline image catalog, raw unknown DAT field, two revisions, KSS mismatch, manifest diff, offline persistence
+PASS KRL Monaco, symbolic preview, SRC/DAT, version conflict, diff, restore to v3, offline revision persistence, zero page errors
+PASS max 6, 1/3/6 panels, reconnect, expand/close, cleanup, unverified network inventory persistence, TCP loopback probe without application bytes, offline reload

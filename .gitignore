@@ -1,0 +1,16 @@
+.pixi/
+releases/
+core/build-ninja/
+core/build-phase07-clean/
+core/build-phase08-clean/
+core/build-phase09-clean/
+core/build-phase10-clean/
+core/build-phase11-clean/
+core/build-phase12-clean/
+core/build-phase13-clean/
+core/build-phase14-clean/
+core/build-phase15-clean/
+core/build-phase16-clean/
+apps/desktop/node_modules/
+apps/desktop/dist/
+__pycache__/

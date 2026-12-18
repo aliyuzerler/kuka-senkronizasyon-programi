@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "source": "illustrative_joint_samples",
+  "modelId": "reference-kr6r900sixx",
+  "robotCount": 6,
+  "units": { "joint": "rad", "time": "ns" },
+  "samples": [
+    {
+      "sequence": 1,
+      "sampleTimeNs": 0,
+      "jointRadiansByRobot": [
+        [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]
+      ]
+    },
+    {
+      "sequence": 2,
+      "sampleTimeNs": 1000000000,
+      "jointRadiansByRobot": [
+        [1.5707963267948966, 0, 0, 0, 0, 0], [-1.5707963267948966, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]
+      ]
+    },
+    {
+      "sequence": 3,
+      "sampleTimeNs": 2000000000,
+      "jointRadiansByRobot": [
+        [0, 0, 0, 0, 0, 0], [0.7853981633974483, 0, 0, 0, 0, 0], [-0.7853981633974483, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[1/11] Building CXX object CMakeFiles/studio_sim.dir/sim/virtual_controller.cpp.obj
+[2/11] Building CXX object CMakeFiles/eigen_fk_cli.dir/verification/eigen_fk_cli.cpp.obj
+[3/11] Linking CXX executable eigen_fk_cli.exe
+[4/11] Building CXX object CMakeFiles/sim_tests.dir/tests/sim_tests.cpp.obj
+[5/11] Building CXX object CMakeFiles/studio_sim.dir/scenario.cpp.obj
+[6/11] Linking CXX static library libstudio_sim.a
+[7/11] Building CXX object CMakeFiles/eigen_reference_tests.dir/tests/eigen_reference_tests.cpp.obj
+[8/11] Building CXX object CMakeFiles/mrs_core.dir/main.cpp.obj
+[9/11] Linking CXX executable eigen_reference_tests.exe
+[10/11] Linking CXX executable sim_tests.exe
+[11/11] Linking CXX executable mrs_core.exe

@@ -1,0 +1,125 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Multi Robot Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1440px;padding:24px 4%;background:#0b111b;color:#edf3fb;font:15px 'Segoe UI',sans-serif}header,section,article,hgroup{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,hgroup{justify-content:space-between}header{padding-bottom:20px;border-bottom:1px solid #293343;font-size:20px;font-weight:650}i{font-style:normal;color:#56e1bc;background:#103632;font-size:12px;padding:7px 12px;border-radius:30px}h1{font-size:28px;margin:24px 0 14px}small,label,footer,p{font-size:14px;color:#a4b5ca}button,input,select{font:inherit;padding:10px;border:1px solid #38475b;background:#1a2536;color:white;border-radius:7px}button{cursor:pointer;font-weight:600;padding-inline:17px}button:hover{border-color:#56e1bc}button:disabled{opacity:.45;cursor:default}#run{background:#56e1bc;color:#09221f;min-width:120px}section,article,details{background:#111c2b;border:1px solid #27364b;padding:16px;border-radius:12px}section{align-items:end}label>*{display:block;margin-top:6px;width:100%}#run{margin-left:auto}#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));margin:20px 0;gap:12px}strong{display:block;color:white;font:600 23px Consolas,monospace;margin-top:5px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:14px}article{display:block;padding:14px}svg{width:100%;height:140px;margin:10px 0;background:radial-gradient(#304158 1px,transparent 1px) center/15px 15px;border-radius:6px}progress{appearance:none;width:100%;height:5px;margin-top:12px}progress::-webkit-progress-bar{background:#2a394d}progress::-webkit-progress-value{background:#56e1bc}details,footer{margin-top:20px}details{overflow:auto}summary{cursor:pointer;font-weight:bold}td,th{padding:5px;text-align:left}td input{width:135px}table{font-size:13px;width:100%}b{color:#ffb45e}footer{line-height:1.6}#events{max-height:140px;overflow:auto;white-space:pre-line;color:#bcd2ea} @media(max-width:700px){#run{margin-left:0}}
+</style>
+<header><span><b>◈</b> &nbsp;Multi Robot Studio</span><i>● &nbsp; ÇEVRİMDIŞI SİMÜLASYON</i></header>
+<hgroup><h1>Senkron çalışma</h1><button id="export">Deney kaydını indir ↓</button></hgroup>
+<section><label>Robot sayısı<select id="count"></select></label><label>Hareket süresi<select id="duration"><option value="4000">4 saniye</option><option value="8000" selected>8 saniye</option><option value="16000">16 saniye</option></select></label>
+<label>Geciken robot<select id="late"></select></label><label>Hazırlık gecikmesi<select id="delay"><option value="500">500 ms</option><option value="2000" selected>2 saniye</option><option value="5000">5 saniye</option></select></label>
+<button id="run">▶ Başlat</button><button id="reset">Sıfırla</button></section>
+<div id="stats"><small>Grup durumu<strong id="status"></strong></small><small>Hazır robot<strong id="ready"></strong></small><small>Sanal saat<strong id="time"></strong></small><small>Başlama farkı<strong id="skew"></strong></small><small>Ortak ilerleme<strong id="percent"></strong></small></div>
+<div id="grid"></div>
+<details><summary>Kontrolör envanteri</summary><p>Örnek profilleri düzenleyebilirsiniz. KSS ve model bilgilerini kendi kayıtlarınızdan girin. Tüm gerçek erişimler kapalıdır. Değişiklikleri saklamak için deney kaydını indirin.</p>
+<table><thead><tr><th>Robot</th><th>Aile</th><th>KSS</th><th>Model</th><th>Lisans</th><th>RSI / EKI / ekran / dosya</th></tr></thead><tbody id="inventory"></tbody></table></details>
+<details open><summary>Olay günlüğü</summary><p id="events"></p></details>
+<footer>Grup tüm robotlar hazır olana kadar bekler. Kollar aynı sanal anda, farklı açısal mesafelerle örnek hareketi tamamlar. Başlama farkı sanal zaman damgalarından hesaplanır. Şematik gösterim fizik, çarpışma veya saha emniyeti doğrulaması sağlamaz.</footer>
+<script>
+const $=id=>document.getElementById(id)
+const idFor=i=>'R'+String(i+1).padStart(2,'0')
+const profiles=Array.from({length:6},(_,i)=>({id:idFor(i),controllerFamily:i%2?'KRC2':'KRC4',kssVersion:'',modelId:'',license:'',source:'simulation',capabilities:{RSI:null,EKI:null,screen:null,file:null}}))
+profiles.forEach(p=>$('count').add(new Option(profiles.indexOf(p)+1,profiles.indexOf(p)+1)))
+$('count').value=6
+let robots,t,gate,duration,running,anchor,log,started
+function eventAt(ms,msg){log.push({ms,msg});$('events').textContent=log.slice().reverse().map(e=>(e.ms/1000).toFixed(3)+' s   ·   '+e.msg).join('\n')}
+function configure(){
+ const n=+$('count').value
+ $('late').replaceChildren(new Option('Yok',-1))
+ $('inventory').replaceChildren()
+ profiles.slice(0,n).forEach((p,i)=>{
+ $('late').add(new Option(p.id,i))
+ const row=$('inventory').insertRow()
+ row.insertCell().textContent=p.id
+ for(const key of ['controllerFamily','kssVersion','modelId','license']){
+ const el=document.createElement(key==='controllerFamily'?'select':'input')
+ if(el.tagName==='SELECT')for(const family of ['KRC2','KRC4'])el.add(new Option(family,family))
+ el.value=p[key];el.placeholder='Bilinmiyor';el.maxLength=60
+ el.oninput=()=>{p[key]=el.value;robots[i].card.querySelector('small').textContent=p.controllerFamily}
+ row.insertCell().append(el)
+ }
+ row.insertCell().textContent='Bilinmiyor · Kapalı'
+ })
+ reset()
+}
+function reset(){
+ running=started=false;t=0;log=[];duration=+$('duration').value
+ gate=+$('late').value<0?0:+$('delay').value
+ $('delay').disabled=!gate
+ $('grid').replaceChildren()
+ robots=profiles.slice(0,+$('count').value).map((p,i)=>{
+ const card=document.createElement('article')
+ card.innerHTML=`<hgroup><span><b>${p.id}</b> &nbsp; <small>${p.controllerFamily}</small></span><i></i></hgroup>
+ <svg viewBox="0 0 320 160"><path stroke="#405471" d="M25 146H295"/><path fill="#72849e" d="M60 145L70 123H110L120 145Z"/>
+ <path class="trace" fill="none" stroke="#60e1bc" stroke-dasharray="3 4"/>
+ <g stroke-linecap="round" stroke-linejoin="round" fill="none"><path stroke="#08111d" stroke-width="28"/><path stroke="#ff9d39" stroke-width="21"/></g>
+ <g fill="#243a50" stroke="#cad7e6" stroke-width="4"><circle r="13" cx="90" cy="125"/><circle r="11"/><circle r="8"/></g>
+ <path stroke="#56e1bc" stroke-width="5" fill="none" d="M-9 20V9H9V20M0 9V0"/></svg>
+ <hgroup><small class="angle"></small><span></span></hgroup><progress max="1" value="0"></progress>`
+ $('grid').append(card)
+ const pose=u=>{
+ const a=-2.12+i%3*.14+u*(1.5-i%4*.12),b=-.25+u*.74
+ const x=90+86*Math.cos(a),y=125+86*Math.sin(a)
+ return {a,x,y,X:x+92*Math.cos(b),Y:y+92*Math.sin(b)}
+ }
+ card.querySelector('.trace').setAttribute('d',Array.from({length:51},(_,j)=>{let q=pose(j/50);return (j?'L':'M')+q.X+' '+q.Y}).join(' '))
+ return {card,pose,readyAt:i===+$('late').value?gate:0,start:null,end:null}
+ })
+ eventAt(0,'Senaryo hazır · '+robots.length+' sanal robot')
+ render()
+}
+function render(){
+ const done=t===gate+duration, waiting=t<gate
+ const state=done?'Tamamlandı':!started?'Hazır':!running?'Duraklatıldı':waiting?'Bekliyor':'Harekette'
+ $('status').textContent=state
+ $('run').textContent=done?'Tekrar çalıştır':running?'Ⅱ Duraklat':started?'▶ Devam':'▶ Başlat'
+ document.querySelectorAll('section select,td input,td select').forEach(el=>el.disabled=started||el.id==='delay'&&!gate)
+ $('ready').textContent=robots.filter(r=>t>=r.readyAt).length+' / '+robots.length
+ $('time').textContent=(t/1000).toFixed(3)+' s'
+ const starts=robots.map(r=>r.start)
+ $('skew').textContent=starts.includes(null)?'—':Math.max(...starts)-Math.min(...starts)+' ms'
+ const f=Math.max(0,(t-gate)/duration)
+ $('percent').textContent='%'+Math.floor(f*100)
+ robots.forEach(({card,pose,readyAt})=>{
+ const {a,x,y,X,Y}=pose(f*f*(3-2*f))
+ card.querySelectorAll('g path').forEach(path=>path.setAttribute('d',`M90 125L${x} ${y}L${X} ${Y}`))
+ const circles=card.querySelectorAll('circle')
+ circles[1].setAttribute('transform',`translate(${x} ${y})`)
+ circles[2].setAttribute('transform',`translate(${X} ${Y})`)
+ card.querySelector('svg>path:last-child').setAttribute('transform',`translate(${X} ${Y})`)
+ const tag=card.querySelector('i')
+ tag.textContent=t<readyAt?'Hazırlanıyor':waiting?'Hazır':state
+ tag.style.color=t<readyAt?'#ffb45e':''
+ card.querySelector('.angle').textContent='Omuz açısı  '+(a*180/Math.PI).toFixed(1)+'°'
+ card.querySelector('hgroup:last-of-type span').textContent='%'+Math.floor(f*100)
+ card.querySelector('progress').value=f
+ })
+}
+function advance(ms){
+ t=Math.min(gate+duration,ms)
+ if(t>=gate&&robots[0].start===null){
+ robots.forEach(r=>r.start=gate)
+ eventAt(gate,'Tüm robotlar hazır · ortak hareket başladı')
+ }
+ if(t===gate+duration){
+ running=false;robots.forEach(r=>r.end=t);eventAt(t,'Tüm robotlar hedefe ulaştı')
+ }
+ render()
+}
+function frame(now){if(running)advance(Math.max(t,Math.floor(now-anchor)));requestAnimationFrame(frame)}
+$('run').onclick=()=>{
+ if(t===gate+duration)reset()
+ if(running){running=false;eventAt(t,'Grup duraklatıldı');render();return}
+ anchor=performance.now()-t
+ eventAt(t,started?'Devam edildi':gate?'Grup son robotu bekliyor':'Deney başladı')
+ started=running=true;advance(t)
+}
+$('count').onchange=configure
+for(const id of ['duration','late','delay'])$(id).onchange=reset
+$('reset').onclick=reset
+$('export').onclick=()=>{
+ const data={version:1,mode:'simulation',simTimeMs:t,durationMs:duration,robotProfiles:robots.map(({readyAt,start,end},i)=>({...profiles[i],readyMs:readyAt,startMs:start,endMs:end})),events:log}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='robot-deneyi.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+configure();requestAnimationFrame(frame)
+</script></html>

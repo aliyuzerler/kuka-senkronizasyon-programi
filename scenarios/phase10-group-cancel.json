@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "command": "coordinate_virtual",
+  "robotCount": 6,
+  "scenario": "group_cancel"
+}

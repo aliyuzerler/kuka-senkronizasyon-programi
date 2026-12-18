@@ -1,0 +1,6 @@
+KURULUM PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Shortcut-c26cd2a9
+Calistirma: START-STUDIO.cmd. Gercek robot hareketi ve yazma kapali.
+PASS Start Menu and Desktop shortcuts target installed launcher and robot icon
+KALDIRMA PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Shortcut-c26cd2a9
+Electron kullanici verileri bu islemde silinmez.
+PASS both shortcuts and isolated installation removed

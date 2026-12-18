@@ -1,0 +1,11 @@
+[workspace]
+name = "multi-robot-studio-kinematics"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[dependencies]
+python = "3.12.*"
+pinocchio = "4.1.0.*"
+eigen = "5.0.1.*"
+mujoco = "3.6.0.*"

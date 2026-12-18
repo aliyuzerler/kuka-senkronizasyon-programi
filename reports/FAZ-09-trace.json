@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "mode": "simulation",
+  "source": "illustrative_network_model",
+  "profile": "combined",
+  "seed": 42,
+  "robotCount": 6,
+  "assumptions": {
+    "messagesPerRobot": 10,
+    "periodNs": 10000000,
+    "baseDelayNs": 2000000,
+    "extraDelayNs": 6000000,
+    "jitterRangeNs": [
+      -2000000,
+      2000000
+    ],
+    "lossCountPerRobot": 1,
+    "deviceDriftPpm": 100,
+    "reorderExtraDelayNs": 15000000
+  },
+  "finalSimTimeNs": 99312495,
+  "robots": [
+    {
+      "robotId": "R01",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 7976004,
+      "finalDeviceClockErrorNs": 9000
+    },
+    {
+      "robotId": "R02",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 8020462,
+      "finalDeviceClockErrorNs": 9000
+    },
+    {
+      "robotId": "R03",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 7421292,
+      "finalDeviceClockErrorNs": 9000
+    },
+    {
+      "robotId": "R04",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 8551363,
+      "finalDeviceClockErrorNs": 9000
+    },
+    {
+      "robotId": "R05",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 8080212,
+      "finalDeviceClockErrorNs": 9000
+    },
+    {
+      "robotId": "R06",
+      "sent": 10,
+      "accepted": 8,
+      "lost": 1,
+      "rejectedStale": 1,
+      "meanAcceptedDelayNs": 8106035,
+      "finalDeviceClockErrorNs": 9000
+    }
+  ],
+  "events": [
+    {
+      "robotId": "R03",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 6253644,
+      "eventTimeNs": 6253644,
+      "delayNs": 6253644,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 6520096,
+      "eventTimeNs": 6520096,
+      "delayNs": 6520096,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 7372380,
+      "eventTimeNs": 7372380,
+      "delayNs": 7372380,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 7464055,
+      "eventTimeNs": 7464055,
+      "delayNs": 7464055,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 7465504,
+      "eventTimeNs": 7465504,
+      "delayNs": 7465504,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 0,
+      "sendTimeNs": 0,
+      "deviceTimeNs": 0,
+      "receiveTimeNs": 8494094,
+      "eventTimeNs": 8494094,
+      "delayNs": 8494094,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 17819182,
+      "eventTimeNs": 17819182,
+      "delayNs": 7819182,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 18675685,
+      "eventTimeNs": 18675685,
+      "delayNs": 8675685,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 19343110,
+      "eventTimeNs": 19343110,
+      "delayNs": 9343110,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 19403248,
+      "eventTimeNs": 19403248,
+      "delayNs": 9403248,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 19633974,
+      "eventTimeNs": 19633974,
+      "delayNs": 9633974,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 1,
+      "sendTimeNs": 10000000,
+      "deviceTimeNs": 10001000,
+      "receiveTimeNs": 19925228,
+      "eventTimeNs": 19925228,
+      "delayNs": 9925228,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 37057381,
+      "eventTimeNs": 37057381,
+      "delayNs": 7057381,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 37447858,
+      "eventTimeNs": 37447858,
+      "delayNs": 7447858,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 37768857,
+      "eventTimeNs": 37768857,
+      "delayNs": 7768857,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 38982093,
+      "eventTimeNs": 38982093,
+      "delayNs": 8982093,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 39002261,
+      "eventTimeNs": 39002261,
+      "delayNs": 9002261,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 3,
+      "sendTimeNs": 30000000,
+      "deviceTimeNs": 30003000,
+      "receiveTimeNs": 39919058,
+      "eventTimeNs": 39919058,
+      "delayNs": 9919058,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 40000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 40000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 41318962,
+      "eventTimeNs": 41318962,
+      "delayNs": 21318962,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 42817543,
+      "eventTimeNs": 42817543,
+      "delayNs": 22817543,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 43009373,
+      "eventTimeNs": 43009373,
+      "delayNs": 23009373,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 43208492,
+      "eventTimeNs": 43208492,
+      "delayNs": 23208492,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 44376369,
+      "eventTimeNs": 44376369,
+      "delayNs": 24376369,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 2,
+      "sendTimeNs": 20000000,
+      "deviceTimeNs": 20002000,
+      "receiveTimeNs": 44863056,
+      "eventTimeNs": 44863056,
+      "delayNs": 24863056,
+      "disposition": "rejected_stale"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": 48196347,
+      "eventTimeNs": 48196347,
+      "delayNs": 8196347,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": 48222268,
+      "eventTimeNs": 48222268,
+      "delayNs": 8222268,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": 48225605,
+      "eventTimeNs": 48225605,
+      "delayNs": 8225605,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 4,
+      "sendTimeNs": 40000000,
+      "deviceTimeNs": 40004000,
+      "receiveTimeNs": 49290340,
+      "eventTimeNs": 49290340,
+      "delayNs": 9290340,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 50000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": 57058015,
+      "eventTimeNs": 57058015,
+      "delayNs": 7058015,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": 57415464,
+      "eventTimeNs": 57415464,
+      "delayNs": 7415464,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": 58025767,
+      "eventTimeNs": 58025767,
+      "delayNs": 8025767,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": 58440367,
+      "eventTimeNs": 58440367,
+      "delayNs": 8440367,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 5,
+      "sendTimeNs": 50000000,
+      "deviceTimeNs": 50005000,
+      "receiveTimeNs": 58720932,
+      "eventTimeNs": 58720932,
+      "delayNs": 8720932,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 66486218,
+      "eventTimeNs": 66486218,
+      "delayNs": 6486218,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 66725399,
+      "eventTimeNs": 66725399,
+      "delayNs": 6725399,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 66781715,
+      "eventTimeNs": 66781715,
+      "delayNs": 6781715,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 67251138,
+      "eventTimeNs": 67251138,
+      "delayNs": 7251138,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 68934411,
+      "eventTimeNs": 68934411,
+      "delayNs": 8934411,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 6,
+      "sendTimeNs": 60000000,
+      "deviceTimeNs": 60006000,
+      "receiveTimeNs": 69593709,
+      "eventTimeNs": 69593709,
+      "delayNs": 9593709,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 70000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": 76239123,
+      "eventTimeNs": 76239123,
+      "delayNs": 6239123,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": 76444479,
+      "eventTimeNs": 76444479,
+      "delayNs": 6444479,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": 76938830,
+      "eventTimeNs": 76938830,
+      "delayNs": 6938830,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": 77968353,
+      "eventTimeNs": 77968353,
+      "delayNs": 7968353,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 7,
+      "sendTimeNs": 70000000,
+      "deviceTimeNs": 70007000,
+      "receiveTimeNs": 79673298,
+      "eventTimeNs": 79673298,
+      "delayNs": 9673298,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 80000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": null,
+      "eventTimeNs": 80000000,
+      "delayNs": null,
+      "disposition": "lost"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": 86414854,
+      "eventTimeNs": 86414854,
+      "delayNs": 6414854,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": 87879718,
+      "eventTimeNs": 87879718,
+      "delayNs": 7879718,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": 88264403,
+      "eventTimeNs": 88264403,
+      "delayNs": 8264403,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 8,
+      "sendTimeNs": 80000000,
+      "deviceTimeNs": 80008000,
+      "receiveTimeNs": 89920617,
+      "eventTimeNs": 89920617,
+      "delayNs": 9920617,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R01",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 96476879,
+      "eventTimeNs": 96476879,
+      "delayNs": 6476879,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R03",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 96651302,
+      "eventTimeNs": 96651302,
+      "delayNs": 6651302,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R06",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 97870159,
+      "eventTimeNs": 97870159,
+      "delayNs": 7870159,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R05",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 98382729,
+      "eventTimeNs": 98382729,
+      "delayNs": 8382729,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R04",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 98890297,
+      "eventTimeNs": 98890297,
+      "delayNs": 8890297,
+      "disposition": "accepted"
+    },
+    {
+      "robotId": "R02",
+      "sequence": 9,
+      "sendTimeNs": 90000000,
+      "deviceTimeNs": 90009000,
+      "receiveTimeNs": 99312495,
+      "eventTimeNs": 99312495,
+      "delayNs": 9312495,
+      "disposition": "accepted"
+    }
+  ]
+}

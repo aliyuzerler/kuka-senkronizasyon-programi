@@ -1,0 +1,22 @@
+test_between_samples_swept_bound_prevents_false_pass (test_collision_service.CollisionTests.test_between_samples_swept_bound_prevents_false_pass) ... ok
+test_clear_two_and_six_reference_trajectories (test_collision_service.CollisionTests.test_clear_two_and_six_reference_trajectories) ... ok
+test_invalid_request_integrity_and_determinism (test_collision_service.CollisionTests.test_invalid_request_integrity_and_determinism) ... ok
+test_joint_interpolation_motion_is_inside_declared_bound (test_collision_service.CollisionTests.test_joint_interpolation_motion_is_inside_declared_bound) ... ok
+test_known_robot_robot_part_and_cell_rejections (test_collision_service.CollisionTests.test_known_robot_robot_part_and_cell_rejections) ... ok
+test_segment_geometry_known_cases (test_collision_service.CollisionTests.test_segment_geometry_known_cases) ... ok
+test_calibration_translation_and_rotation_in_world (test_part_geometry_service.PartGeometryTests.test_calibration_translation_and_rotation_in_world) ... ok
+test_simple_independent_frame_and_orientation_case (test_part_geometry_service.PartGeometryTests.test_simple_independent_frame_and_orientation_case) ... ok
+test_two_then_six_and_independent_world_chain (test_part_geometry_service.PartGeometryTests.test_two_then_six_and_independent_world_chain) ... ok
+test_unreachable_invalid_pose_and_contract_rejection (test_part_geometry_service.PartGeometryTests.test_unreachable_invalid_pose_and_contract_rejection) ... ok
+test_analytic_continuous_bounds_apply_in_the_declared_domain (test_trajectory_service.TrajectoryTests.test_analytic_continuous_bounds_apply_in_the_declared_domain) ... ok
+test_common_retiming_and_too_short_request (test_trajectory_service.TrajectoryTests.test_common_retiming_and_too_short_request) ... ok
+test_degenerate_circle_and_sample_discontinuity_rejection (test_trajectory_service.TrajectoryTests.test_degenerate_circle_and_sample_discontinuity_rejection) ... ok
+test_joint_position_limit_and_proven_distant_target_rejection (test_trajectory_service.TrajectoryTests.test_joint_position_limit_and_proven_distant_target_rejection) ... ok
+test_lin_points_are_collinear_and_circ_midpoint_is_via (test_trajectory_service.TrajectoryTests.test_lin_points_are_collinear_and_circ_midpoint_is_via) ... ok
+test_schema_and_fixture_model_integrity (test_trajectory_service.TrajectoryTests.test_schema_and_fixture_model_integrity) ... ok
+test_six_paths_share_duration_and_exact_endpoints (test_trajectory_service.TrajectoryTests.test_six_paths_share_duration_and_exact_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.368s
+
+OK

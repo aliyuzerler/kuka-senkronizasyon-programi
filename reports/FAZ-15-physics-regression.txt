@@ -1,0 +1,13 @@
+test_mujoco_gravity_contact_and_clock (test_drop_fixture.DropFixtureTests.test_mujoco_gravity_contact_and_clock) ... ok
+test_reject_other_steps_and_commands (test_drop_fixture.DropFixtureTests.test_reject_other_steps_and_commands) ... ok
+test_repeatability_and_fixed_fixture_hash (test_drop_fixture.DropFixtureTests.test_repeatability_and_fixed_fixture_hash) ... ok
+test_all_grips_release_and_part_falls (test_grip_fixture.GripFixtureTests.test_all_grips_release_and_part_falls) ... ok
+test_com_shift_redistributes_simulated_vertical_force (test_grip_fixture.GripFixtureTests.test_com_shift_redistributes_simulated_vertical_force) ... ok
+test_overconstraint_and_strict_request_rejection (test_grip_fixture.GripFixtureTests.test_overconstraint_and_strict_request_rejection) ... ok
+test_reproducibility_and_fixture_integrity (test_grip_fixture.GripFixtureTests.test_reproducibility_and_fixture_integrity) ... ok
+test_rigid_weld_and_compliant_contact_are_distinct (test_grip_fixture.GripFixtureTests.test_rigid_weld_and_compliant_contact_are_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.484s
+
+OK

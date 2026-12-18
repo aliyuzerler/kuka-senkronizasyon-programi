@@ -1,0 +1,17 @@
+test_distant_target_proven_unreachable (test_reference_service.ReferenceKinematicsTests.test_distant_target_proven_unreachable) ... ok
+test_fk_ik_round_trip (test_reference_service.ReferenceKinematicsTests.test_fk_ik_round_trip) ... ok
+test_independent_axis_one_pose_and_degrees (test_reference_service.ReferenceKinematicsTests.test_independent_axis_one_pose_and_degrees) ... ok
+test_independent_zero_reference_pose (test_reference_service.ReferenceKinematicsTests.test_independent_zero_reference_pose) ... ok
+test_joint_limits_and_invalid_rotation (test_reference_service.ReferenceKinematicsTests.test_joint_limits_and_invalid_rotation) ... ok
+test_model_contract_and_provenance (test_reference_service.ReferenceKinematicsTests.test_model_contract_and_provenance) ... ok
+test_modified_model_hash_is_rejected (test_reference_service.ReferenceKinematicsTests.test_modified_model_hash_is_rejected) ... ok
+test_reference_scene_one_three_six_and_axis_direction (test_reference_service.ReferenceKinematicsTests.test_reference_scene_one_three_six_and_axis_direction) ... ok
+test_reject_unknown_model_and_robot_count (test_reference_service.ReferenceKinematicsTests.test_reject_unknown_model_and_robot_count) ... ok
+test_robot_specific_joint_samples_match_world_tcp (test_reference_service.ReferenceKinematicsTests.test_robot_specific_joint_samples_match_world_tcp) ... ok
+test_singularity_and_regular_pose (test_reference_service.ReferenceKinematicsTests.test_singularity_and_regular_pose) ... ok
+test_world_to_base_transform (test_reference_service.ReferenceKinematicsTests.test_world_to_base_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.133s
+
+OK

@@ -1,0 +1,6547 @@
+{
+  "schemaVersion": 1,
+  "source": "virtual_supervisor_model",
+  "runs": [
+    {
+      "robotCount": 1,
+      "scenario": "normal",
+      "operatorAction": "none",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": null,
+      "cancelTimeNs": null,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 125000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "coordinator_crash",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "coordinator_crash",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "coordinator_crash",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": 155000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 140000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 155000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 255000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "link_loss",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "link_loss",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "link_loss",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": 155000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 140000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 155000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 255000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "controller_freeze",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "controller_freeze",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "controller_freeze",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": 155000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 140000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 155000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 255000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "data_corruption",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "data_corruption",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 1,
+      "scenario": "data_corruption",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 25000000,
+      "restartTimeNs": 135000000,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 10000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 25000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 120000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 135000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 235000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "normal",
+      "operatorAction": "none",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": null,
+      "cancelTimeNs": null,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 135000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "coordinator_crash",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "coordinator_crash",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "coordinator_crash",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": 165000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 150000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 165000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 265000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "link_loss",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "link_loss",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "link_loss",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": 165000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 150000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 165000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 265000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "controller_freeze",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "controller_freeze",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "controller_freeze",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": 165000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 150000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 165000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 265000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "data_corruption",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "data_corruption",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 3,
+      "scenario": "data_corruption",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 35000000,
+      "restartTimeNs": 145000000,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 20000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 35000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 110000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 120000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 125000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 130000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 130000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 145000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 245000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "normal",
+      "operatorAction": "none",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": null,
+      "cancelTimeNs": null,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 150000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "coordinator_crash",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "coordinator_crash",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "coordinator_crash",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": 180000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "coordinator_crash_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "supervisor_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 20,
+          "simTimeNs": 155000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 21,
+          "simTimeNs": 160000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 22,
+          "simTimeNs": 165000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 23,
+          "simTimeNs": 165000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 24,
+          "simTimeNs": 180000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 25,
+          "simTimeNs": 280000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "link_loss",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "link_loss",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "link_loss",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": 180000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "link_loss_injected",
+          "outcome": "messages_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "link_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 20,
+          "simTimeNs": 155000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 21,
+          "simTimeNs": 160000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 22,
+          "simTimeNs": 165000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 23,
+          "simTimeNs": 165000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 24,
+          "simTimeNs": 180000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 25,
+          "simTimeNs": 280000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "controller_freeze",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "controller_freeze",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "controller_freeze",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 90000000,
+      "cancelTimeNs": 90000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": 180000000,
+      "checksumValid": null,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "controller_freeze_injected",
+          "outcome": "heartbeat_stopped",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 90000000,
+          "action": "controller_heartbeat_timeout",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 90000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 100000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 110000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 120000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 130000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 150000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 20,
+          "simTimeNs": 155000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 21,
+          "simTimeNs": 160000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 22,
+          "simTimeNs": 165000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 23,
+          "simTimeNs": 165000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 24,
+          "simTimeNs": 180000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 25,
+          "simTimeNs": 280000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "data_corruption",
+      "operatorAction": "none",
+      "groupState": "cancelled",
+      "restartLocked": true,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "data_corruption",
+      "operatorAction": "acknowledge",
+      "groupState": "cancelled",
+      "restartLocked": false,
+      "runEpoch": 1,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": null,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        }
+      ]
+    },
+    {
+      "robotCount": 6,
+      "scenario": "data_corruption",
+      "operatorAction": "restart",
+      "groupState": "completed",
+      "restartLocked": false,
+      "runEpoch": 2,
+      "faultDetectedTimeNs": 70000000,
+      "cancelTimeNs": 70000000,
+      "firstStartTimeNs": 50000000,
+      "restartTimeNs": 160000000,
+      "checksumValid": false,
+      "events": [
+        {
+          "eventSeq": 1,
+          "simTimeNs": 0,
+          "action": "created",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 2,
+          "simTimeNs": 10000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 3,
+          "simTimeNs": 15000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 4,
+          "simTimeNs": 20000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 5,
+          "simTimeNs": 25000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 6,
+          "simTimeNs": 30000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 7,
+          "simTimeNs": 35000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 8,
+          "simTimeNs": 35000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 9,
+          "simTimeNs": 50000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 10,
+          "simTimeNs": 70000000,
+          "action": "data_corruption_injected",
+          "outcome": "checksum_invalid",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 11,
+          "simTimeNs": 70000000,
+          "action": "checksum_mismatch",
+          "outcome": "fault_detected",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 12,
+          "simTimeNs": 70000000,
+          "action": "group_cancelled",
+          "outcome": "restart_locked",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 13,
+          "simTimeNs": 80000000,
+          "action": "automatic_restart_attempt",
+          "outcome": "blocked_by_interlock",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 14,
+          "simTimeNs": 90000000,
+          "action": "fault_clear_injected",
+          "outcome": "conditions_restored",
+          "restartLocked": true
+        },
+        {
+          "eventSeq": 15,
+          "simTimeNs": 100000000,
+          "action": "operator_acknowledged",
+          "outcome": "interlock_released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 16,
+          "simTimeNs": 110000000,
+          "action": "manual_restart_requested",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 17,
+          "simTimeNs": 120000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 18,
+          "simTimeNs": 125000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 19,
+          "simTimeNs": 130000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 20,
+          "simTimeNs": 135000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 21,
+          "simTimeNs": 140000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 22,
+          "simTimeNs": 145000000,
+          "action": "ready",
+          "outcome": "accepted",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 23,
+          "simTimeNs": 145000000,
+          "action": "barrier",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 24,
+          "simTimeNs": 160000000,
+          "action": "start",
+          "outcome": "released",
+          "restartLocked": false
+        },
+        {
+          "eventSeq": 25,
+          "simTimeNs": 260000000,
+          "action": "complete",
+          "outcome": "accepted",
+          "restartLocked": false
+        }
+      ]
+    }
+  ],
+  "sixRobotFaultTraces": {
+    "coordinator_crash": [
+      {
+        "eventSeq": 1,
+        "simTimeNs": 0,
+        "action": "created",
+        "outcome": "accepted",
+        "robotId": null,
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 2,
+        "simTimeNs": 10000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R01",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 3,
+        "simTimeNs": 15000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R02",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 4,
+        "simTimeNs": 20000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R03",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 5,
+        "simTimeNs": 25000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R04",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 6,
+        "simTimeNs": 30000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R05",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 7,
+        "simTimeNs": 35000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R06",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 8,
+        "simTimeNs": 35000000,
+        "action": "barrier",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "scheduled",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 9,
+        "simTimeNs": 50000000,
+        "action": "start",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 10,
+        "simTimeNs": 70000000,
+        "action": "coordinator_crash_injected",
+        "outcome": "heartbeat_stopped",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "crashed",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 11,
+        "simTimeNs": 90000000,
+        "action": "supervisor_heartbeat_timeout",
+        "outcome": "fault_detected",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "crashed",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 12,
+        "simTimeNs": 90000000,
+        "action": "group_cancelled",
+        "outcome": "restart_locked",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "crashed",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 13,
+        "simTimeNs": 100000000,
+        "action": "automatic_restart_attempt",
+        "outcome": "blocked_by_interlock",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "crashed",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "healthy"
+          }
+        ]
+      }
+    ],
+    "link_loss": [
+      {
+        "eventSeq": 1,
+        "simTimeNs": 0,
+        "action": "created",
+        "outcome": "accepted",
+        "robotId": null,
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 2,
+        "simTimeNs": 10000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R01",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 3,
+        "simTimeNs": 15000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R02",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 4,
+        "simTimeNs": 20000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R03",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 5,
+        "simTimeNs": 25000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R04",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 6,
+        "simTimeNs": 30000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R05",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 7,
+        "simTimeNs": 35000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R06",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 8,
+        "simTimeNs": 35000000,
+        "action": "barrier",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "scheduled",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 9,
+        "simTimeNs": 50000000,
+        "action": "start",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 10,
+        "simTimeNs": 70000000,
+        "action": "link_loss_injected",
+        "outcome": "messages_stopped",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "disconnected"
+          }
+        ]
+      },
+      {
+        "eventSeq": 11,
+        "simTimeNs": 90000000,
+        "action": "link_timeout",
+        "outcome": "fault_detected",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "disconnected"
+          }
+        ]
+      },
+      {
+        "eventSeq": 12,
+        "simTimeNs": 90000000,
+        "action": "group_cancelled",
+        "outcome": "restart_locked",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "disconnected"
+          }
+        ]
+      },
+      {
+        "eventSeq": 13,
+        "simTimeNs": 100000000,
+        "action": "automatic_restart_attempt",
+        "outcome": "blocked_by_interlock",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "disconnected"
+          }
+        ]
+      }
+    ],
+    "controller_freeze": [
+      {
+        "eventSeq": 1,
+        "simTimeNs": 0,
+        "action": "created",
+        "outcome": "accepted",
+        "robotId": null,
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 2,
+        "simTimeNs": 10000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R01",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 3,
+        "simTimeNs": 15000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R02",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 4,
+        "simTimeNs": 20000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R03",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 5,
+        "simTimeNs": 25000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R04",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 6,
+        "simTimeNs": 30000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R05",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 7,
+        "simTimeNs": 35000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R06",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 8,
+        "simTimeNs": 35000000,
+        "action": "barrier",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "scheduled",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 9,
+        "simTimeNs": 50000000,
+        "action": "start",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 10,
+        "simTimeNs": 70000000,
+        "action": "controller_freeze_injected",
+        "outcome": "heartbeat_stopped",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "frozen"
+          }
+        ]
+      },
+      {
+        "eventSeq": 11,
+        "simTimeNs": 90000000,
+        "action": "controller_heartbeat_timeout",
+        "outcome": "fault_detected",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "frozen"
+          }
+        ]
+      },
+      {
+        "eventSeq": 12,
+        "simTimeNs": 90000000,
+        "action": "group_cancelled",
+        "outcome": "restart_locked",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "frozen"
+          }
+        ]
+      },
+      {
+        "eventSeq": 13,
+        "simTimeNs": 100000000,
+        "action": "automatic_restart_attempt",
+        "outcome": "blocked_by_interlock",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "frozen"
+          }
+        ]
+      }
+    ],
+    "data_corruption": [
+      {
+        "eventSeq": 1,
+        "simTimeNs": 0,
+        "action": "created",
+        "outcome": "accepted",
+        "robotId": null,
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 2,
+        "simTimeNs": 10000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R01",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 3,
+        "simTimeNs": 15000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R02",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 4,
+        "simTimeNs": 20000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R03",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 5,
+        "simTimeNs": 25000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R04",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "waiting",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 6,
+        "simTimeNs": 30000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R05",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "waiting",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 7,
+        "simTimeNs": 35000000,
+        "action": "ready",
+        "outcome": "accepted",
+        "robotId": "R06",
+        "groupState": "preparing",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 8,
+        "simTimeNs": 35000000,
+        "action": "barrier",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "scheduled",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "ready",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "ready",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 9,
+        "simTimeNs": 50000000,
+        "action": "start",
+        "outcome": "released",
+        "robotId": null,
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "healthy"
+          }
+        ]
+      },
+      {
+        "eventSeq": 10,
+        "simTimeNs": 70000000,
+        "action": "data_corruption_injected",
+        "outcome": "checksum_invalid",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "corrupt_data"
+          }
+        ]
+      },
+      {
+        "eventSeq": 11,
+        "simTimeNs": 70000000,
+        "action": "checksum_mismatch",
+        "outcome": "fault_detected",
+        "robotId": "R06",
+        "groupState": "running",
+        "coordinatorState": "running",
+        "restartLocked": false,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "running",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "running",
+            "health": "corrupt_data"
+          }
+        ]
+      },
+      {
+        "eventSeq": 12,
+        "simTimeNs": 70000000,
+        "action": "group_cancelled",
+        "outcome": "restart_locked",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "corrupt_data"
+          }
+        ]
+      },
+      {
+        "eventSeq": 13,
+        "simTimeNs": 80000000,
+        "action": "automatic_restart_attempt",
+        "outcome": "blocked_by_interlock",
+        "robotId": null,
+        "groupState": "cancelled",
+        "coordinatorState": "running",
+        "restartLocked": true,
+        "runEpoch": 1,
+        "robots": [
+          {
+            "id": "R01",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R02",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R03",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R04",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R05",
+            "state": "cancelled",
+            "health": "healthy"
+          },
+          {
+            "id": "R06",
+            "state": "cancelled",
+            "health": "corrupt_data"
+          }
+        ]
+      }
+    ]
+  }
+}

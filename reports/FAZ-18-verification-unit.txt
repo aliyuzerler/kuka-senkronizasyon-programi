@@ -1,0 +1,9 @@
+test_injected_orientation_error_causes_failure (test_compare_reference.IndependentReferenceTests.test_injected_orientation_error_causes_failure) ... ok
+test_injected_position_error_causes_failure (test_compare_reference.IndependentReferenceTests.test_injected_position_error_causes_failure) ... ok
+test_request_and_fixture_integrity (test_compare_reference.IndependentReferenceTests.test_request_and_fixture_integrity) ... ok
+test_six_distinct_reference_poses_match_eigen (test_compare_reference.IndependentReferenceTests.test_six_distinct_reference_poses_match_eigen) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.148s
+
+OK

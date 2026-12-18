@@ -1,0 +1,2 @@
+Sample ZIP entries [ 2, 2 ]
+Sample DAT raw values [ '12', '13' ]

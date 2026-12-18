@@ -1,0 +1,4 @@
+Resuming existing release stage
+Generating SBOM and manifest
+Compressing Windows release ZIP
+{"archive": "C:\\Users\\DELL\\Documents\\ChatGPT\\MULT\u0130 ROBOT STUD\u0130O\\MULTI-ROBOT-STUDIO\\releases\\MultiRobotStudio-0.1.0-win-x64-r5.zip", "bytes": 624021250, "sha256": "b57ef15cfccb487298fbbb72570e7a86b3a50dcc56c2d49c8a94e1332a820867", "sbomComponents": 103}

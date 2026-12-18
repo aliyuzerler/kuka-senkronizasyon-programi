@@ -1,0 +1,28 @@
+✓ Lockfile passes supply-chain policies (verified 11m ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +165
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\DELL\AppData\Local\pnpm\store\v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 165, reused 165, downloaded 0, added 165, done
+.../esbuild@0.28.2/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.28.2/node_modules/esbuild postinstall: Done
+
+dependencies:
++ react 19.3.1
++ react-dom 19.3.1
++ sql.js 1.17.0
+
+devDependencies:
++ @types/node 24.19.5
++ @types/react 19.3.3
++ @types/react-dom 19.3.0
++ @vitejs/plugin-react 5.2.0
++ electron 39.8.10
++ typescript 5.9.3
++ vite 7.3.8
++ vitest 4.1.12
+
+Done in 1.1s using pnpm v11.25.0

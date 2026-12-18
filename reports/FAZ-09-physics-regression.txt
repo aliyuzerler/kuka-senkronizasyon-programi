@@ -1,0 +1,8 @@
+test_mujoco_gravity_contact_and_clock (test_drop_fixture.DropFixtureTests.test_mujoco_gravity_contact_and_clock) ... ok
+test_reject_other_steps_and_commands (test_drop_fixture.DropFixtureTests.test_reject_other_steps_and_commands) ... ok
+test_repeatability_and_fixed_fixture_hash (test_drop_fixture.DropFixtureTests.test_repeatability_and_fixed_fixture_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.014s
+
+OK

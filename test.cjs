@@ -1,0 +1,38 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+;(async()=>{
+const browser=await chromium.launch({channel:'chrome'})
+try{
+const p=await browser.newPage()
+const errors=[]
+p.on('pageerror',e=>errors.push(e.message))
+await p.goto(require('node:url').pathToFileURL(__dirname+'/Studio.html').href)
+for(const n of [1,3,6]){
+await p.selectOption('#count',String(n))
+assert.equal(await p.locator('article').count(),n)
+await p.selectOption('#late',String(n-1))
+await p.click('#run')
+await p.waitForTimeout(150)
+assert.equal(await p.textContent('#ready'),(n-1)+' / '+n)
+assert.equal(await p.textContent('#percent'),'%0')
+await p.click('#run')
+const time=await p.textContent('#time')
+await p.waitForTimeout(150)
+assert.equal(await p.textContent('#time'),time)
+await p.click('#run')
+await p.waitForFunction(()=>document.querySelector('#status').textContent==='Tamamlandı')
+const [download]=await Promise.all([p.waitForEvent('download'),p.click('#export')])
+const data=JSON.parse(require('fs').readFileSync(await download.path()))
+assert.equal(data.robotProfiles.length,n)
+assert(data.robotProfiles.every(r=>r.startMs===2000&&r.endMs===10000&&Object.values(r.capabilities).every(x=>x===null)))
+assert.equal(await p.textContent('#skew'),'0 ms')
+await p.click('#reset')
+assert.equal(await p.textContent('#time'),'0.000 s')
+console.log('PASS',n,'robots, wait, pause, resume, start 2000 ms, end 10000 ms, export, reset')
+}
+await p.selectOption('#late','-1')
+await p.click('#run')
+assert.equal(await p.textContent('#status'),'Harekette')
+assert.deepEqual(errors,[])
+console.log('PASS immediate start, no browser errors')
+}finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

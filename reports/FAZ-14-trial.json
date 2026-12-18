@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "source": "illustrative_capsule_sweep",
+  "runs": [
+    {
+      "robotCount": 2,
+      "scenario": "clear",
+      "result": "accepted",
+      "checkedIntervals": 20,
+      "minimumClearanceLowerBoundM": 0.2709799364898765,
+      "firstRejection": null,
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 2,
+      "scenario": "robot_robot",
+      "result": "rejected",
+      "checkedIntervals": 1,
+      "minimumClearanceLowerBoundM": -0.05076979608486724,
+      "firstRejection": {
+        "kind": "robot_robot",
+        "entities": [
+          "R01",
+          "R02"
+        ],
+        "classification": "sample_overlap",
+        "intervalStartNs": 0,
+        "intervalEndNs": 65518535,
+        "clearanceLowerBoundM": -0.05076979608486724
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 2,
+      "scenario": "robot_part",
+      "result": "rejected",
+      "checkedIntervals": 8,
+      "minimumClearanceLowerBoundM": -0.008250187933188748,
+      "firstRejection": {
+        "kind": "robot_part",
+        "entities": [
+          "R01",
+          "part"
+        ],
+        "classification": "swept_possible",
+        "intervalStartNs": 458629744,
+        "intervalEndNs": 524148279,
+        "clearanceLowerBoundM": -0.008250187933188748
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 2,
+      "scenario": "robot_cell",
+      "result": "rejected",
+      "checkedIntervals": 9,
+      "minimumClearanceLowerBoundM": -0.010969378423790036,
+      "firstRejection": {
+        "kind": "robot_cell",
+        "entities": [
+          "R01",
+          "cell_obstacle"
+        ],
+        "classification": "swept_possible",
+        "intervalStartNs": 524148279,
+        "intervalEndNs": 589666814,
+        "clearanceLowerBoundM": -0.010969378423790036
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 6,
+      "scenario": "clear",
+      "result": "accepted",
+      "checkedIntervals": 20,
+      "minimumClearanceLowerBoundM": 0.2341589526235482,
+      "firstRejection": null,
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 6,
+      "scenario": "robot_robot",
+      "result": "rejected",
+      "checkedIntervals": 1,
+      "minimumClearanceLowerBoundM": -0.05076979608486724,
+      "firstRejection": {
+        "kind": "robot_robot",
+        "entities": [
+          "R01",
+          "R02"
+        ],
+        "classification": "sample_overlap",
+        "intervalStartNs": 0,
+        "intervalEndNs": 84085052,
+        "clearanceLowerBoundM": -0.05076979608486724
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 6,
+      "scenario": "robot_part",
+      "result": "rejected",
+      "checkedIntervals": 8,
+      "minimumClearanceLowerBoundM": -0.008250187933188748,
+      "firstRejection": {
+        "kind": "robot_part",
+        "entities": [
+          "R01",
+          "part"
+        ],
+        "classification": "swept_possible",
+        "intervalStartNs": 588595363,
+        "intervalEndNs": 672680415,
+        "clearanceLowerBoundM": -0.008250187933188748
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    },
+    {
+      "robotCount": 6,
+      "scenario": "robot_cell",
+      "result": "rejected",
+      "checkedIntervals": 9,
+      "minimumClearanceLowerBoundM": -0.010969378423790036,
+      "firstRejection": {
+        "kind": "robot_cell",
+        "entities": [
+          "R01",
+          "cell_obstacle"
+        ],
+        "classification": "swept_possible",
+        "intervalStartNs": 672680415,
+        "intervalEndNs": 756765467,
+        "clearanceLowerBoundM": -0.010969378423790036
+      },
+      "modelSha256": "0162e3fc0e8cb70548fd789f6343388afaa3a812df7e08f529ce5ea78348c520",
+      "layoutSha256": "af6d0977fb5bc7efee8c00730a37ea55688c5d8ca83f966228b85e90961976ce",
+      "trajectoryFixtureSha256": "90c90cb29a6d8e68807c00862addd9437b789f8b7bf97d6c2fdc2a70caec1455"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[1/7] Building CXX object CMakeFiles/studio_sim.dir/sim/virtual_controller.cpp.obj
+[2/7] Building CXX object CMakeFiles/sim_tests.dir/tests/sim_tests.cpp.obj
+[3/7] Building CXX object CMakeFiles/studio_sim.dir/scenario.cpp.obj
+[4/7] Building CXX object CMakeFiles/mrs_core.dir/main.cpp.obj
+[5/7] Linking CXX static library libstudio_sim.a
+[6/7] Linking CXX executable sim_tests.exe
+[7/7] Linking CXX executable mrs_core.exe

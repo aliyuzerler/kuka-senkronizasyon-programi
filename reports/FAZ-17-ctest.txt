@@ -1,0 +1,13 @@
+Test project C:/Users/DELL/Documents/ChatGPT/MULTİ ROBOT STUDİO/MULTI-ROBOT-STUDIO/core/build-phase17-clean
+    Start 1: health_contract
+1/4 Test #1: health_contract ..................   Passed    0.03 sec
+    Start 2: reject_unknown
+2/4 Test #2: reject_unknown ...................   Passed    0.02 sec
+    Start 3: simulated_controllers
+3/4 Test #3: simulated_controllers ............   Passed    0.05 sec
+    Start 4: eigen_reference_frames
+4/4 Test #4: eigen_reference_frames ...........   Passed    0.01 sec
+
+100% tests passed out of 4
+
+Total Test time (real) =   0.12 sec

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "source": "manual_gc_diagnostic_only",
+  "request": {
+    "schemaVersion": 1,
+    "command": "benchmark_virtual",
+    "robotCount": 6,
+    "sessionCount": 1,
+    "iterations": 500
+  },
+  "samples": [
+    {
+      "elapsedSeconds": 0.0000028,
+      "rssBytes": 39440384,
+      "heapUsedBytes": 5084264,
+      "heapTotalBytes": 8183808,
+      "externalBytes": 2284165,
+      "batches": 0
+    },
+    {
+      "elapsedSeconds": 10.1909437,
+      "rssBytes": 62058496,
+      "heapUsedBytes": 5337032,
+      "heapTotalBytes": 23650304,
+      "externalBytes": 2282903,
+      "batches": 46
+    },
+    {
+      "elapsedSeconds": 20.0233831,
+      "rssBytes": 79421440,
+      "heapUsedBytes": 5314200,
+      "heapTotalBytes": 40165376,
+      "externalBytes": 2282903,
+      "batches": 91
+    },
+    {
+      "elapsedSeconds": 30.1449995,
+      "rssBytes": 79814656,
+      "heapUsedBytes": 5340944,
+      "heapTotalBytes": 40165376,
+      "externalBytes": 2282903,
+      "batches": 138
+    },
+    {
+      "elapsedSeconds": 40.0962824,
+      "rssBytes": 80138240,
+      "heapUsedBytes": 5343520,
+      "heapTotalBytes": 40165376,
+      "externalBytes": 2282903,
+      "batches": 183
+    },
+    {
+      "elapsedSeconds": 50.0336794,
+      "rssBytes": 114974720,
+      "heapUsedBytes": 5343816,
+      "heapTotalBytes": 73719808,
+      "externalBytes": 2282903,
+      "batches": 231
+    },
+    {
+      "elapsedSeconds": 60.0439388,
+      "rssBytes": 114925568,
+      "heapUsedBytes": 5344968,
+      "heapTotalBytes": 73719808,
+      "externalBytes": 2282903,
+      "batches": 280
+    }
+  ]
+}

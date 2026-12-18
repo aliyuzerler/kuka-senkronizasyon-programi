@@ -1,0 +1,10 @@
+PASS seven accessible tabs, keyboard and narrow-width navigation, one visible view, KRL/3D/network state preserved, hidden playback stopped
+PASS Phase 09 six-robot combined faults, deterministic replay, stale rejection, exact IPC validation, 1-robot UI
+PASS 6-robot telemetry record, stale quality, null physical fields, saved replay, offline persistence, playback
+PASS Phase 07 reference model FK, singularity, IK and 90-degree reference pose in Electron; extra IPC field rejected
+PASS Phase 08 Three.js six-arm scene, 1/3/6 cap, MuJoCo falling part, separate clocks, contact and IPC rejection
+PASS Phase 08 pinned robot-specific joint samples 0/1/2 s -> Three scene and physics sample 0/100/200; independent R01 TCP check, R02/R03 joint directions, foreign request rejected
+OBSERVED Phase 08 visual frames during integration: 390; physics steps: 200; no FPS acceptance claim
+PASS ZIP archive and offline image catalog, raw unknown DAT field, two revisions, KSS mismatch, manifest diff, offline persistence
+PASS KRL Monaco, symbolic preview, SRC/DAT, version conflict, diff, restore to v3, offline revision persistence, zero page errors
+PASS max 6, 1/3/6 panels, reconnect, expand/close, cleanup, unverified network inventory persistence, TCP loopback probe without application bytes, offline reload

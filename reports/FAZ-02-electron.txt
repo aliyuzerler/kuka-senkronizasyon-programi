@@ -1,0 +1,1 @@
+PASS Electron offline reload, 6/12/24 normal/disconnect/stale scenarios, repeatability, UI, SQLite, C++ IPC isolation

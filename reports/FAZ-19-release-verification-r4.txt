@@ -1,0 +1,18 @@
+PASS ZIP SHA-256 dc7d6e3f2ffd7e8d71d0f8abb284e361ee8354bda4bf43ce8e4811c4303e6c0a bytes 623292924
+PASS ZIP CRC and contained paths: 49570 entries
+PASS manifest critical hashes, simulation-only capability flags, CycloneDX licenses and notices: 103 components
+COMMAND powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\releases\_phase19_test_extract_4e4bff5f\MultiRobotStudio-0.1.0-win-x64\Install-Studio.ps1 -Destination C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e -NoShortcut
+KURULUM PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e
+Calistirma: START-STUDIO.cmd. Gercek robot hareketi ve yazma kapali.
+EXIT 0
+PASS manifest critical hashes, simulation-only capability flags, CycloneDX licenses and notices: 103 components
+COMMAND node C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\test_installed.cjs C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e
+PASS installed offline Electron: six virtual panels, C++ core, SQLite, Pinocchio FK, MuJoCo fixture, blocked real adapter, no renderer errors
+EXIT 0
+COMMAND powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e\Uninstall-Studio.ps1 -Destination C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e
+KALDIRMA PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-45080f2e
+Electron kullanici verileri bu islemde silinmez.
+EXIT 0
+PASS isolated installation removed; test user data handled separately
+PASS tampered package refused before copying
+PASS uninstall rejects a target outside LOCALAPPDATA

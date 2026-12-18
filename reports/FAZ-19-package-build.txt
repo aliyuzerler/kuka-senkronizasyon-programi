@@ -1,0 +1,22 @@
+Copying Electron and compiled UI
+Copying offline Python/MuJoCo environment
+Generating SBOM and manifest
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\build_bundle.py", line 188, in <module>
+    build()
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\build_bundle.py", line 167, in build
+    count = write_sbom()
+            ^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\build_bundle.py", line 112, in write_sbom
+    components = installed_npm_components() + installed_conda_components()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\build_bundle.py", line 78, in installed_npm_components
+    package = json.loads((path / "package.json").read_text(encoding="utf-8"))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\DELL\\Documents\\ChatGPT\\MULTİ ROBOT STUDİO\\MULTI-ROBOT-STUDIO\\apps\\desktop\\node_modules\\.pnpm\\@types+trusted-types@2.0.7\\node_modules\\@types\\trusted-types\\package.json'

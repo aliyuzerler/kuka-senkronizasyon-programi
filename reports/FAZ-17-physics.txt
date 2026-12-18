@@ -1,0 +1,59 @@
+test_drop_fixture (unittest.loader._FailedTest.test_drop_fixture) ... ERROR
+test_grip_fixture (unittest.loader._FailedTest.test_grip_fixture) ... ERROR
+test_step_benchmark (unittest.loader._FailedTest.test_step_benchmark) ... ERROR
+
+======================================================================
+ERROR: test_drop_fixture (unittest.loader._FailedTest.test_drop_fixture)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_drop_fixture
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\test_drop_fixture.py", line 4, in <module>
+    import drop_fixture as fixture
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\drop_fixture.py", line 8, in <module>
+    import mujoco
+ModuleNotFoundError: No module named 'mujoco'
+
+
+======================================================================
+ERROR: test_grip_fixture (unittest.loader._FailedTest.test_grip_fixture)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_grip_fixture
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\test_grip_fixture.py", line 5, in <module>
+    import grip_fixture as grip
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\grip_fixture.py", line 8, in <module>
+    import mujoco
+ModuleNotFoundError: No module named 'mujoco'
+
+
+======================================================================
+ERROR: test_step_benchmark (unittest.loader._FailedTest.test_step_benchmark)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_step_benchmark
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\test_step_benchmark.py", line 3, in <module>
+    import step_benchmark as benchmark
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\physics\step_benchmark.py", line 10, in <module>
+    import mujoco
+ModuleNotFoundError: No module named 'mujoco'
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (errors=3)

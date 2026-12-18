@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "command": "network_experiment",
+  "robotCount": 6,
+  "seed": 42,
+  "profile": "combined"
+}

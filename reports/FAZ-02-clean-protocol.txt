@@ -1,0 +1,4 @@
+PASS 6 none deterministic JSON, virtual time, unique IDs, unknown capabilities, expected quality
+PASS 12 disconnect deterministic JSON, virtual time, unique IDs, unknown capabilities, expected quality
+PASS 24 stale deterministic JSON, virtual time, unique IDs, unknown capabilities, expected quality
+PASS malformed, unsupported, wrong version, invalid count/fault, extra field, oversized input rejected

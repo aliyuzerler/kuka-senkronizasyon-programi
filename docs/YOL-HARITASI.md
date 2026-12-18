@@ -1,0 +1,21 @@
+# Fazlar
+- 00: Fizibilite ve envanter
+- 01: Temel mimari
+- 02: Sanal kontrolörler
+- 03: Çoklu pendant
+- 04: KRL Studio
+- 05: MADA ve imaj yönetimi
+- 06: Telemetri ve teşhis
+- 07: Kinematik
+- 08: 3D dijital ikiz
+- 09: Sanal zaman ve ağ
+- 10: Zamansal koordinasyon
+- 11: Yörünge planlama
+- 12: Geometrik koordinasyon
+- 13: Ortak parça taşıma
+- 14: Çarpışma analizi
+- 15: Arıza ve dayanıklılık
+- 16: Ölçek ve performans
+- 17: Gerçek kontrolör fizibilitesi
+- 18: Bağımsız doğrulama
+- 19: Dağıtım ve kabul

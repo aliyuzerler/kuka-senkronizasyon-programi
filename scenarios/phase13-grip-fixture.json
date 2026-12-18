@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "source": "illustrative_grip_fixture",
+  "partMassKg": 1.0,
+  "partHalfSizeM": [0.1, 0.1, 0.05],
+  "timestepS": 0.005,
+  "steps": 300,
+  "padCenterXM": 0.1195,
+  "contactFriction": 1.5,
+  "shiftedComXM": 0.03,
+  "lossStep": 100,
+  "rigidConflictM": 0.005,
+  "rigidToleranceM": 0.001
+}

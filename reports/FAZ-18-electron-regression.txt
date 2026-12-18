@@ -1,0 +1,1 @@
+PASS six slots, read-only feasibility UI and IPC, published example does not activate adapter, no TCP connection, R07/write rejection, no renderer errors

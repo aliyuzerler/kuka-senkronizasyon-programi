@@ -1,0 +1,21 @@
+test_reference_service (unittest.loader._FailedTest.test_reference_service) ... ERROR
+
+======================================================================
+ERROR: test_reference_service (unittest.loader._FailedTest.test_reference_service)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_reference_service
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\core\kinematics\test_reference_service.py", line 5, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)

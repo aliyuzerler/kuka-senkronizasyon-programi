@@ -1,0 +1,21 @@
+PASS ZIP SHA-256 ede7c8e6014585934f623a4e1f5906636e51429e5436abc02bb4bbdf19f32d72 bytes 623292641
+PASS ZIP CRC and contained paths: 49570 entries
+PASS manifest critical hashes, simulation-only capability flags, CycloneDX licenses and notices: 103 components
+COMMAND powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\releases\_phase19_test_extract_a78df1e6\MultiRobotStudio-0.1.0-win-x64\Install-Studio.ps1 -Destination C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Test-a5ef92e3 -NoShortcut
+Get-FileHash : The term 'Get-FileHash' is not recognized as the name of a cmdlet, function, script file, or operable pr
+ogram. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At C:\Users\DELL\Documents\ChatGPT\MULTİ ROBOT STUDİO\MULTI-ROBOT-STUDIO\releases\_phase19_test_extract_a78df1e6\MultiR
+obotStudio-0.1.0-win-x64\Install-Studio.ps1:24 char:8
++       (Get-FileHash -LiteralPath $sourceFile -Algorithm SHA256).Hash. ...
++        ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-FileHash:String) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : CommandNotFoundException
+EXIT 1
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\verify_bundle.py", line 110, in <module>
+    main()
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\verify_bundle.py", line 78, in main
+    run(["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
+  File "C:\Users\DELL\Documents\ChatGPT\MULT� ROBOT STUD�O\MULTI-ROBOT-STUDIO\release\verify_bundle.py", line 39, in run
+    raise AssertionError("Unexpected command exit code")
+AssertionError: Unexpected command exit code

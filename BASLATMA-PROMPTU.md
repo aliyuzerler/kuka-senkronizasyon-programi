@@ -1,0 +1,1 @@
+AGENTS.md, README.md ve docs klasörünü oku. prompts/FAZ-00-GELISTIRME.md dosyasını uygula; ardından FAZ-00-TEST.md ile bağımsız doğrulama yap. Gerçek robota bağlanma. Raporu sun ve onay bekle.

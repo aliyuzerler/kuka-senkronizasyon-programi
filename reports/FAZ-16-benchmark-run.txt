@@ -1,0 +1,19 @@
+MEASURED 1 × 1 independent session(s), 5 repeats
+MEASURED 3 × 1 independent session(s), 5 repeats
+MEASURED 6 × 1 independent session(s), 5 repeats
+MEASURED 6 × 2 independent session(s), 5 repeats
+MEASURED 6 × 4 independent session(s), 5 repeats
+SOAK 4s, 20 batches
+SOAK 9s, 40 batches
+SOAK 13s, 60 batches
+SOAK 18s, 80 batches
+SOAK 22s, 100 batches
+SOAK 26s, 120 batches
+SOAK 31s, 140 batches
+SOAK 35s, 160 batches
+SOAK 39s, 180 batches
+SOAK 43s, 200 batches
+SOAK 48s, 220 batches
+SOAK 52s, 240 batches
+SOAK 56s, 260 batches
+PASS benchmark written: C:\Users\DELL\Documents\ChatGPT\MULTİ ROBOT STUDİO\MULTI-ROBOT-STUDIO\reports\FAZ-16-benchmark-raw.json; 279 soak batches; 60s target

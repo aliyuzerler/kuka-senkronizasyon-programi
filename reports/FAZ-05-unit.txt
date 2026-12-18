@@ -1,0 +1,10 @@
+$ vitest run
+
+ RUN  v4.1.12 C:/Users/DELL/Documents/ChatGPT/MULTİ ROBOT STUDİO/MULTI-ROBOT-STUDIO/apps/desktop
+
+
+ Test Files  7 passed (7)
+      Tests  25 passed (25)
+   Start at  00:42:05
+   Duration  510ms (transform 355ms, setup 0ms, import 633ms, tests 319ms, environment 1ms)
+

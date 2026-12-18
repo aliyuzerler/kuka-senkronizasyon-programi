@@ -1,0 +1,6 @@
+CycloneDX 1.5
+Components: 103
+Origins: {'pnpm production graph': 12, 'bundled pixi environment': 90, 'bundled Electron runtime': 1}
+Declared licenses: {'(MPL-2.0 OR Apache-2.0)': 1, '0BSD': 1, 'Apache-2.0': 18, 'Apache-2.0 WITH LLVM-exception': 2, 'BSD-2-Clause': 5, 'BSD-3-Clause': 20, 'BSD-3-Clause AND SMLNJ': 1, 'BSL-1.0': 5, 'CECILL-C': 1, 'EPL-1.0': 1, 'ISC': 1, 'LGPL-2.1-only': 1, 'LGPL-3.0-or-later': 1, 'LicenseRef-IntelSimplifiedSoftwareOct2022': 1, 'LicenseRef-MicrosoftVisualCpp2015-2022Runtime': 2, 'LicenseRef-MicrosoftWindowsSDK10': 1, 'LicenseRef-Public-Domain': 1, 'LicenseRef-Qhull': 1, 'LicenseRef-pyopengl': 1, 'MIT': 25, 'MPL-2.0': 2, 'PSF-2.0': 1, 'Python-2.0': 2, 'TCL': 1, 'Zlib': 5, 'blessing': 1, 'bzip2-1.0.6': 1}
+LGPL metadata: [('casadi', '3.7.2', 'LGPL-3.0-or-later'), ('libiconv', '1.18', 'LGPL-2.1-only')]
+Interpretation: package metadata only; compliance and completeness require separate review.

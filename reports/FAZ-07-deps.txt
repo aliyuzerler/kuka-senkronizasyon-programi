@@ -1,0 +1,8 @@
+The default environment has been installed.
+
+eigen                  5.0.1                     h5112557_3               1.25 MiB  conda  https://conda.anaconda.org/conda-forge
+libpinocchio           4.1.0                     hef15082_2               6.04 MiB  conda  https://conda.anaconda.org/conda-forge
+pinocchio              4.1.0                     py312h31b3e1b_2          8.53 KiB  conda  https://conda.anaconda.org/conda-forge
+pinocchio-python       4.1.0                     py312h03d9780_2         10.95 MiB  conda  https://conda.anaconda.org/conda-forge
+python                 3.12.16                   hb12b558_0_cpython      15.13 MiB  conda  https://conda.anaconda.org/conda-forge
+

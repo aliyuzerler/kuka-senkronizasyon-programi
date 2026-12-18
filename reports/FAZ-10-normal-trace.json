@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "mode": "simulation",
+  "source": "virtual_barrier_model",
+  "robotCount": 6,
+  "scenario": "normal",
+  "assumptions": {
+    "readyDeadlineNs": 100000000,
+    "startDelayNs": 15000000,
+    "runDurationNs": 100000000,
+    "baselineReadyFirstNs": 10000000,
+    "baselineReadySpacingNs": 5000000
+  },
+  "groupState": "completed",
+  "readyRobotIds": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+  ],
+  "barrierTimeNs": 35000000,
+  "scheduledStartTimeNs": 50000000,
+  "commonStartTimeNs": 50000000,
+  "completionTimeNs": 150000000,
+  "cancelTimeNs": null,
+  "cancelReason": null,
+  "finalSimTimeNs": 150000000,
+  "robots": [
+    {
+      "id": "R01",
+      "state": "completed"
+    },
+    {
+      "id": "R02",
+      "state": "completed"
+    },
+    {
+      "id": "R03",
+      "state": "completed"
+    },
+    {
+      "id": "R04",
+      "state": "completed"
+    },
+    {
+      "id": "R05",
+      "state": "completed"
+    },
+    {
+      "id": "R06",
+      "state": "completed"
+    }
+  ],
+  "timeline": [
+    {
+      "simTimeNs": 0,
+      "action": "created",
+      "robotId": null,
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 0,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "waiting"
+        },
+        {
+          "id": "R02",
+          "state": "waiting"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 10000000,
+      "action": "ready",
+      "robotId": "R01",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 1,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "waiting"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 15000000,
+      "action": "ready",
+      "robotId": "R02",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 2,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 20000000,
+      "action": "ready",
+      "robotId": "R03",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 3,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 25000000,
+      "action": "ready",
+      "robotId": "R04",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 4,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 30000000,
+      "action": "ready",
+      "robotId": "R05",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 5,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "ready",
+      "robotId": "R06",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "barrier",
+      "robotId": null,
+      "outcome": "released",
+      "groupState": "barrier_released",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "start_scheduled",
+      "robotId": null,
+      "outcome": "accepted",
+      "groupState": "scheduled",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 50000000,
+      "action": "start",
+      "robotId": null,
+      "outcome": "released",
+      "groupState": "running",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "running"
+        },
+        {
+          "id": "R02",
+          "state": "running"
+        },
+        {
+          "id": "R03",
+          "state": "running"
+        },
+        {
+          "id": "R04",
+          "state": "running"
+        },
+        {
+          "id": "R05",
+          "state": "running"
+        },
+        {
+          "id": "R06",
+          "state": "running"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 150000000,
+      "action": "complete",
+      "robotId": null,
+      "outcome": "accepted",
+      "groupState": "completed",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "completed"
+        },
+        {
+          "id": "R02",
+          "state": "completed"
+        },
+        {
+          "id": "R03",
+          "state": "completed"
+        },
+        {
+          "id": "R04",
+          "state": "completed"
+        },
+        {
+          "id": "R05",
+          "state": "completed"
+        },
+        {
+          "id": "R06",
+          "state": "completed"
+        }
+      ]
+    }
+  ]
+}

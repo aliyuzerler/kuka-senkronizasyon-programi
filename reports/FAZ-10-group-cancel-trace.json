@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "mode": "simulation",
+  "source": "virtual_barrier_model",
+  "robotCount": 6,
+  "scenario": "group_cancel",
+  "assumptions": {
+    "readyDeadlineNs": 100000000,
+    "startDelayNs": 15000000,
+    "runDurationNs": 100000000,
+    "baselineReadyFirstNs": 10000000,
+    "baselineReadySpacingNs": 5000000
+  },
+  "groupState": "cancelled",
+  "readyRobotIds": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+  ],
+  "barrierTimeNs": 35000000,
+  "scheduledStartTimeNs": 50000000,
+  "commonStartTimeNs": null,
+  "completionTimeNs": null,
+  "cancelTimeNs": 45000000,
+  "cancelReason": "operator_cancelled",
+  "finalSimTimeNs": 50000000,
+  "robots": [
+    {
+      "id": "R01",
+      "state": "cancelled"
+    },
+    {
+      "id": "R02",
+      "state": "cancelled"
+    },
+    {
+      "id": "R03",
+      "state": "cancelled"
+    },
+    {
+      "id": "R04",
+      "state": "cancelled"
+    },
+    {
+      "id": "R05",
+      "state": "cancelled"
+    },
+    {
+      "id": "R06",
+      "state": "cancelled"
+    }
+  ],
+  "timeline": [
+    {
+      "simTimeNs": 0,
+      "action": "created",
+      "robotId": null,
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 0,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "waiting"
+        },
+        {
+          "id": "R02",
+          "state": "waiting"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 10000000,
+      "action": "ready",
+      "robotId": "R01",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 1,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "waiting"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 15000000,
+      "action": "ready",
+      "robotId": "R02",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 2,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "waiting"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 20000000,
+      "action": "ready",
+      "robotId": "R03",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 3,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "waiting"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 25000000,
+      "action": "ready",
+      "robotId": "R04",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 4,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "waiting"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 30000000,
+      "action": "ready",
+      "robotId": "R05",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 5,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "waiting"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "ready",
+      "robotId": "R06",
+      "outcome": "accepted",
+      "groupState": "awaiting_ready",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "barrier",
+      "robotId": null,
+      "outcome": "released",
+      "groupState": "barrier_released",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 35000000,
+      "action": "start_scheduled",
+      "robotId": null,
+      "outcome": "accepted",
+      "groupState": "scheduled",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "ready"
+        },
+        {
+          "id": "R02",
+          "state": "ready"
+        },
+        {
+          "id": "R03",
+          "state": "ready"
+        },
+        {
+          "id": "R04",
+          "state": "ready"
+        },
+        {
+          "id": "R05",
+          "state": "ready"
+        },
+        {
+          "id": "R06",
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 45000000,
+      "action": "cancel",
+      "robotId": null,
+      "outcome": "group_cancelled",
+      "groupState": "cancelled",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "cancelled"
+        },
+        {
+          "id": "R02",
+          "state": "cancelled"
+        },
+        {
+          "id": "R03",
+          "state": "cancelled"
+        },
+        {
+          "id": "R04",
+          "state": "cancelled"
+        },
+        {
+          "id": "R05",
+          "state": "cancelled"
+        },
+        {
+          "id": "R06",
+          "state": "cancelled"
+        }
+      ]
+    },
+    {
+      "simTimeNs": 50000000,
+      "action": "start",
+      "robotId": null,
+      "outcome": "ignored_after_cancel",
+      "groupState": "cancelled",
+      "readyCount": 6,
+      "robots": [
+        {
+          "id": "R01",
+          "state": "cancelled"
+        },
+        {
+          "id": "R02",
+          "state": "cancelled"
+        },
+        {
+          "id": "R03",
+          "state": "cancelled"
+        },
+        {
+          "id": "R04",
+          "state": "cancelled"
+        },
+        {
+          "id": "R05",
+          "state": "cancelled"
+        },
+        {
+          "id": "R06",
+          "state": "cancelled"
+        }
+      ]
+    }
+  ]
+}

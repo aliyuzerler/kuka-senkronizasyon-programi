@@ -1,0 +1,2 @@
+KURULUM PASS: C:\Users\DELL\AppData\Local\MultiRobotStudio\app
+Calistirma: START-STUDIO.cmd. Gercek robot hareketi ve yazma kapali.

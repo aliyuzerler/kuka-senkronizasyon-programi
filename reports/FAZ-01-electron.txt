@@ -1,0 +1,1 @@
+PASS Electron launch and offline reload, SQLite ready, C++ ready, isolated renderer, restricted bridge

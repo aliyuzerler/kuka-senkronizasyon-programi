@@ -1,0 +1,6 @@
+KURULUM PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Shortcut-507fb32c
+Calistirma: START-STUDIO.cmd. Gercek robot hareketi ve yazma kapali.
+PASS Start Menu shortcut targets installed START-STUDIO.cmd
+KALDIRMA PASS: C:\Users\DELL\AppData\Local\MultiRobotStudioPhase19Shortcut-507fb32c
+Electron kullanici verileri bu islemde silinmez.
+PASS shortcut and isolated installation removed

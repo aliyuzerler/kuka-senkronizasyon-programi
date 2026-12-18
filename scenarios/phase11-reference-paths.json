@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "command": "plan_reference_trajectories",
+  "modelId": "reference-kr6r900sixx",
+  "robotCount": 6,
+  "sampleCount": 21,
+  "limits": {
+    "jointSpeedRadS": 0.5,
+    "jointAccelerationRadS2": 1.0,
+    "jointJerkRadS3": 4.0,
+    "tcpSpeedMS": 0.15,
+    "tcpAccelerationMS2": 0.4,
+    "tcpJerkMS3": 1.5
+  },
+  "paths": [
+    {"robotId": "R01", "kind": "PTP", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "targetJointRadians": [0.25, -0.5, 0.7, 0.1, 0.4, 0.2]},
+    {"robotId": "R02", "kind": "LIN", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "targetTranslationM": [0.9240878167900807, -0.0938371275684515, 0.52398096866843]},
+    {"robotId": "R03", "kind": "CIRC", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "viaTranslationM": [0.9140878167900807, -0.0838371275684515, 0.52398096866843], "targetTranslationM": [0.9240878167900807, -0.0938371275684515, 0.52398096866843]},
+    {"robotId": "R04", "kind": "PTP", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "targetJointRadians": [0.1, -0.4, 0.7, 0.1, 0.4, 0.2]},
+    {"robotId": "R05", "kind": "LIN", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "targetTranslationM": [0.9040878167900807, -0.0738371275684515, 0.52398096866843]},
+    {"robotId": "R06", "kind": "CIRC", "startJointRadians": [0.1, -0.5, 0.7, 0.1, 0.4, 0.2], "viaTranslationM": [0.9140878167900807, -0.0938371275684515, 0.53398096866843], "targetTranslationM": [0.9240878167900807, -0.0938371275684515, 0.52398096866843]}
+  ]
+}

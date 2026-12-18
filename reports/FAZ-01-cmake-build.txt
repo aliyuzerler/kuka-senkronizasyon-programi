@@ -1,0 +1,7 @@
+CMake Error: Target DependInfo.cmake file not found
+Building CXX object CMakeFiles/mrs_core.dir/main.cpp.obj
+cc1plus.exe: fatal error: C:\Users\DELL\Documents\ChatGPT\MULTÄ° ROBOT STUDÄ°O\MULTI-ROBOT-STUDIO\core\main.cpp: No such file or directory
+compilation terminated.
+mingw32-make[2]: *** [CMakeFiles\mrs_core.dir\build.make:78: CMakeFiles/mrs_core.dir/main.cpp.obj] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:86: CMakeFiles/mrs_core.dir/all] Error 2
+mingw32-make: *** [Makefile:100: all] Error 2

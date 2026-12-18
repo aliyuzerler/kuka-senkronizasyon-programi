@@ -1,0 +1,1 @@
+PASS installed offline Electron: six virtual panels, C++ core, SQLite, Pinocchio FK, MuJoCo fixture, blocked real adapter, no renderer errors
